@@ -1777,9 +1777,9 @@
   },
   {
     "organization": "UTA Faculty Recital",
-    "timestamp": "2026-10-22T19:30-06:00",
+    "timestamp": "2026-10-22T19:30-05:00",
     "date": "Oct 22, 2026",
-    "time": "07:30 pm",
+    "time": "7:30 pm",
     "title": "Schubert: Auf dem Strom",
     "url": "",
     "venue": "Irons Recital Hall",
@@ -1888,9 +1888,9 @@
   },
   {
     "organization": "Harmonia Stellarum",
-    "timestamp": "2026-10-11T15:00:00Z",
+    "timestamp": "2026-10-11T10:00-05:00",
     "date": "Oct 11, 2026",
-    "time": "3:00 pm",
+    "time": "10:00 am",
     "title": "Early Baroque Polyphony",
     "url": "",
     "venue": "First Lutheran Church",
