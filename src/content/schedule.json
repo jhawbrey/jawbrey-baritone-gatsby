@@ -1899,5 +1899,33 @@
     "country": "United States",
     "state": "TX",
     "map": "https://www.google.com/maps/search/?api=1&query=First+Lutheran+Church+1311+Holman+St+Houston+TX+United+States"
+  },
+  {
+    "organization": "UCLA",
+    "timestamp": "2027-03-20T20:00-07:00",
+    "date": "Mar 20, 2027",
+    "time": "8:00 pm",
+    "title": "Roomful of Teeth",
+    "url": "",
+    "venue": "UCLA Nimoy Theater",
+    "address": "1262 Westwood Blvd",
+    "city": "Los Angeles",
+    "country": "United States",
+    "state": "CA",
+    "map": "https://www.google.com/maps/search/?api=1&query=UCLA+Nimoy+Theater+1262+Westwood+Blvd+Los+Angeles+CA+United+States"
+  },
+  {
+    "organization": "UC Irvine",
+    "timestamp": "2027-03-24T20:00-07:00",
+    "date": "Mar 24, 2027",
+    "time": "8:00 pm",
+    "title": "Roomful of Teeth",
+    "url": "",
+    "venue": "Irvine Barclay Theatre",
+    "address": "4242 Campus Dr",
+    "city": "Irvine",
+    "country": "United States",
+    "state": "CA",
+    "map": "https://www.google.com/maps/search/?api=1&query=Irvine+Barclay+Theatre+4242+Campus+Dr+Irvine+CA+United+States"
   }
 ]
